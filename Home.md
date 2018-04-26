@@ -48,3 +48,11 @@ Compile the project:
 6. Again right-click and select Debug as "Tizen RT application.
 
 NOTE: During the debug mode, it stops at a breakpoint. RESUME it for further action.
+
+
+Artik with WIFI using Mobile:
+
+1. Create new project, Select NEW> C Project> PROJECT name> Artik 053c> Artik Onboarding and finish.
+2. Select the ‘artik_onboarding.c” and Select the project> Build project> Flash ALL > Run as Tizen > Debug as Tizen.
+3. Open Artik APP in mobile and scan the QR code on module. It’ll automatically connect to the Artik Module Wi-Fi and then choose another WIFI connection.
+4. Using that APP, we can turn ON/OFF onboard LED.
