@@ -46,3 +46,5 @@ Compile the project:
 4. Right-click on the project name again.
 5. Run as Tizen RT Application
 6. Again right-click and select Debug as "Tizen RT application.
+
+NOTE: During the debug mode, it stops at a breakpoint. RESUME it for further action.
