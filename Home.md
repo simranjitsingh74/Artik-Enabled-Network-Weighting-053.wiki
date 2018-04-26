@@ -34,3 +34,15 @@ Go to Computer directory where IDE is installed.
 4. Select drop-down list, select interface 0 of the dual COM port interface.
 5. Replace "FTDIBUS" driver> WINUSB by clicking "replace driver"
 6. USB JTAG driver installed.
+
+
+Working on Pre-defined project in the Artik IDE:
+1. Select FILE> NEW> C Project> project name> Select Artik 053C> Next> Select "any examples you're interested in"> Accept> Default and Finish.
+
+Compile the project:
+1. Right-click on the project name in the left pane "whatever the name of the project is".
+2. Select "build project"
+3. Flash ALL
+4. Right-click on the project name again.
+5. Run as Tizen RT Application
+6. Again right-click and select Debug as "Tizen RT application.
