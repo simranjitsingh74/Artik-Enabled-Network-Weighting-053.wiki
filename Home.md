@@ -12,4 +12,15 @@ A strip of male to female headers
 Artik IDE Installation:
 1. Download the IDE from Artik Website.
 2. Install it.
-3. Select: "Artil 053 SDK v1.7"  in select the package to install or remove window
+3. Follow the steps mentioned on the Artik Website.
+4. Select: "Artil 053 SDK v1.7"  in select the package to install or remove window
+5. Select: "gcc-aarch64-linux-gnu v5.4.1-2017.05"  in Toolchains
+6. DONE
+
+
+Description:
+Connect the Artik Development Board to the computer using USB.
+Open Artik IDE
+Creating Console window:  select window> show view> console> command shell console> ""Give name to connection name and select the serial port> finish.
+Press reset button the Artik Module
+Details will be shown on the newly created console window about Artik.
