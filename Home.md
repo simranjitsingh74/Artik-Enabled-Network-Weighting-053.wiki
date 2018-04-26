@@ -24,3 +24,13 @@ Open Artik IDE
 Creating Console window:  select window> show view> console> command shell console> ""Give name to connection name and select the serial port> finish.
 Press reset button the Artik Module
 Details will be shown on the newly created console window about Artik.
+
+
+Installing the JTAG Driver for running Tizen RT application:
+Go to Computer directory where IDE is installed.
+1. "ArtikIDE installation directory> tools.
+2. select "zadig-2.3.exe" application and open it.
+3. Under "options", select "list of all devices".
+4. Select drop-down list, select interface 0 of the dual COM port interface.
+5. Replace "FTDIBUS" driver> WINUSB by clicking "replace driver"
+6. USB JTAG driver installed.
